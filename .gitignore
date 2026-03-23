@@ -1,0 +1,34 @@
+# Build output
+target/
+*.class
+*.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Maven wrapper
+.mvn/
+
+# Logs and runtime output
+logs/
+*.log
+
+# Test artifacts (regenerated on each run)
+reports/
+screenshots/
+test-output/
+
+# Gemini/Antigravity workspace
+.gemini/

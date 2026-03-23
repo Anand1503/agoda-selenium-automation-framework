@@ -1,0 +1,26 @@
+{
+  "searchTests": [
+    {
+      "testName": "searchGoa",
+      "destination": "Goa",
+      "expectedMinResults": 1
+    },
+    {
+      "testName": "searchDelhi",
+      "destination": "Delhi",
+      "expectedMinResults": 1
+    },
+    {
+      "testName": "searchBangkok",
+      "destination": "Bangkok",
+      "expectedMinResults": 1
+    }
+  ],
+  "featureTests": {
+    "navigationTabs": ["Hotels", "Flights"],
+    "searchDestination": "Goa",
+    "expectedFilterLabels": ["Free cancellation", "Star rating", "Property type"],
+    "expectedSortOptions": ["Best match", "Price"],
+    "propertyDetailsTabs": ["Overview", "Rooms", "Reviews", "Facilities"]
+  }
+}

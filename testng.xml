@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Agoda Automation Suite" verbose="1" parallel="tests" thread-count="2">
+    <listeners>
+        <listener class-name="com.agoda.automation.listeners.TestListener" />
+        <listener class-name="com.agoda.automation.listeners.RetryListener" />
+    </listeners>
+
+    <!-- SMOKE SUITE — quick validation of core functionality -->
+    <!-- Run with: mvn test -Dgroups=smoke -->
+
+    <!-- FULL SUITE — runs all groups by default -->
+
+    <!-- Existing Search & Booking Tests -->
+    <test name="Agoda Search Tests">
+        <classes>
+            <class name="com.agoda.automation.tests.SearchTest" />
+        </classes>
+    </test>
+
+    <!-- Navigation & Homepage UI Tests -->
+    <test name="Navigation Tests">
+        <classes>
+            <class name="com.agoda.automation.tests.NavigationTest" />
+        </classes>
+    </test>
+
+    <!-- Filter & Sort Tests -->
+    <test name="Filter and Sort Tests">
+        <classes>
+            <class name="com.agoda.automation.tests.FilterAndSortTest" />
+        </classes>
+    </test>
+
+    <!-- Property Details Page Tests -->
+    <test name="Property Details Tests">
+        <classes>
+            <class name="com.agoda.automation.tests.PropertyDetailsTest" />
+        </classes>
+    </test>
+</suite>
